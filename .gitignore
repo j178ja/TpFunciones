@@ -1,0 +1,20 @@
+
+# --- Visual Studio ---
+.vs/
+*.user
+*.suo
+*.pdb
+*.tmp
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Archivos del sistema ---
+Thumbs.db
+.DS_Store
+
+# --- Otros ---
+*.log
