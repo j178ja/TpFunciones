@@ -1,0 +1,9 @@
+
+# Archivos temporales y de configuración local
+.vs/
+*.pyc
+__pycache__/
+*.user
+*.suo
+*.pdb
+*.tmp
