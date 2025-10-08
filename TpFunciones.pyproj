@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>cd6cccdf-3ebd-49bb-8764-af650ef353b9</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>TpFunciones.py</StartupFile>
+    <StartupFile>Main.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,6 +21,7 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="Documentacion\EstractorStrings.py" />
     <Compile Include="Funciones\Ejercicio1.py" />
     <Compile Include="Funciones\Ejercicio3.py" />
     <Compile Include="Funciones\Ejercicio4.py" />
@@ -31,13 +32,17 @@
     <Compile Include="Funciones\Ejercicio9.py" />
     <Compile Include="Funciones\Ejercicio10.py" />
     <Compile Include="Funciones\Ejercicio2.py" />
-    <Compile Include="TpFunciones.py" />
+    <Compile Include="Funciones\__init__.py" />
+    <Compile Include="gitignore" />
+    <Compile Include="Main.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Funciones\" />
+    <Folder Include="Documentacion\" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="TextFile1.txt" />
+    <Content Include="Documentacion\Consignas.txt" />
+    <Content Include="Documentacion\DocumentacionProyecto.md" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
